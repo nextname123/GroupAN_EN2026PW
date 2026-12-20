@@ -1,4 +1,4 @@
-METADADOS — PROJETO DE ECOLOGIA NUMÉRICA 2026 GRUPO AN
+METADADOS — PROJETO DE ECOLOGIA NUMÉRICA 2026 GRUPO AN : Beatriz Costa(64968), Daniel Batalha(63570) and Daniel Teixeira(63525)
 
 **Título:** Fatores associados à cobertura de musgos em troncos de árvores.
 
