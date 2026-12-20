@@ -1,0 +1,20 @@
+METADADOS — PROJETO DE ECOLOGIA NUMÉRICA 2026 GRUPO AN
+
+**Título:** Fatores associados à cobertura de musgos em troncos de árvores.
+
+**Local de estudo:** Parque da Quinta das Conchas e dos Lilases, Lisboa, Portugal.
+
+**Período de amostragem:** 5 a 19 de novembro de 2026.
+
+**Dimensão amostral:** 120 observações.
+
+**Descrição das variáveis:**
+
+- Musgo — Percentagem de cobertura de musgos na superfície amostrada do tronco. Variável quantitativa contínua, expressa em percentagem (%). Valores possíveis entre 0 e 100.
+- Orientacao — Orientação cardinal da superfície amostrada. Variável categórica binária. N = Norte; S = Sul.
+- Especie — Espécie arbórea amostrada. Variável categórica nominal. Populus = Populus nigra; Quercus = Quercus suber; Zelkova = Zelkova carpinifolia.
+- Circunferencia — Circunferência do tronco, medida com uma fita métrica. Variável quantitativa contínua, expressa em centímetros (cm).
+
+**Valores em falta:** Não existem valores em falta.
+
+**Observações:** Os valores de cobertura iguais a zero representam a ausência de musgos na superfície amostrada, não correspondendo a valores em falta.
